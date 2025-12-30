@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student_form.html </title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif;">
+    <form>
+        <fieldset style="width:500px;">
+            <legend style="font-family: Arial, Helvetica, sans-serif; font-weight: bold; text-align: center;">STUDENT REGISTRATION FORM</legend>
+        <label for="fname">Full Name:</label>
+        <input type="text" id="fname" placeholder="Full Name"> <br> <br>
+        <label for="matric no">Matric Number:</label>
+        <input type="text" id="fname" placeholder="matric"> <br> <br>
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" placeholder="email"> <br> <br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="password" required> <br> 
+        <h5>GENDER</h5>
+        <input type="radio" id="male" name="GENDER" value="male">
+        <label for="male">Male</label> <br> 
+        <input type="radio" id="f-male" name="GENDER" value="f-male">
+        <label for="f-male">Fe-Male</label> <br>
+        <input type="radio" id="not to say" name="GENDER" value="Prefer not to Say">
+        <label for="not to say">None</label> <br>
+        <h5>Select Departments:</h5>
+        <label for="department"></label>
+        <select name="department" id="department">
+            <option value=""></option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Software Engineering">Software Engineering</option>
+            <option value="Computer Engineering">Computer Engineering</option>
+            <option value="Mechanical Engineering">Mechanical Engineering</option>
+            <option value="Mechatronics Engineering">Mechatronics Engineering</option>
+            <option value="Cyber Security">Cyber Security</option>
+            <option value="Nursing Science">Nursing Science</option>
+            <option value="Radiography">Radiography</option>
+            <option value="Medical Lab Science">Medical Lab Science</option>
+            <option value="Industrial Chemistry">Industrial Chemistry</option>
+            <option value="Biochemistry">Biochemistry</option>
+            <option value="other">other</option>
+        </select>
+        <h5>Skills Intersted:</h5>
+        <label for="skills">Graphics Design</label>
+        <input type="checkbox" id="skills" name="skills" value="Graphics Design"> <br>
+          <label for="skills">Video Editing</label>
+        <input type="checkbox" id="skills" name="skills" value="Video Editing"> <br>
+          <label for="skills">Website Design</label>
+        <input type="checkbox" id="skills" name="skills" value="Website"> <br>
+          <label for="skills">Data Analytics</label>
+        <input type="checkbox" id="skills" name="skills" value="Data Analytics"> <br>
+          <label for="skills">Data Science</label>
+        <input type="checkbox" id="skills" name="skills" value="Data Scienc"> <br>
+          <label for="skills">AI Engineering</label>
+        <input type="checkbox" id="skills" name="skills" value="AI Engineering"> <br>
+          <label for="skills">ML Engineering</label>
+        <input type="checkbox" id="skills" name="skills" value="ML Engineering"> <br>
+        <label for="other">Others? Specify:</label> 
+        <input type="text" id="other" name="other" value="">
+        <h5>Input Address</h5>
+        <textarea name="address" id="address" rows="5" cols="30"></textarea> <br>
+        <input type="submit">
+        <input type="reset">
+        </fieldset>
+    </form>
+    <footer> &copy; abdulhaq ibrahim abubakar | All rights reserved.</footer>
+</body>
+</html>
